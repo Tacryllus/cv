@@ -1,0 +1,194 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap');
+
+/* General -------------------------------------------*/
+
+body {
+  font-family: "Inter", Arial, sans-serif;
+  font-size: 15px;
+  line-height: 1.5;
+  color: #222;
+
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 0 20px;
+
+  background: white;
+}
+
+a {
+  color: #0366d6;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+h1 {
+  font-size: 32px;
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+h2 {
+  font-size: 20px;
+  font-weight: 600;
+  border-bottom: 1px solid #ddd;
+  padding-bottom: 4px;
+  margin-bottom: 14px;
+}
+
+h3 {
+  font-size: 16px;
+  font-weight: 600;
+  margin-top: 0;
+  margin-bottom: 6px;
+}
+
+section {
+  margin-top: 28px;
+}
+
+section > article {
+  margin-bottom: 16px;
+}
+
+.meta {
+  font-size: 14px;
+  color: #666;
+}
+
+.meta span::after {
+  content: "·";
+  margin-left: 8px;
+}
+
+.meta span:last-child::after {
+  content: "";
+}
+
+/* Header -------------------------------------------*/
+
+header .title .job-title {
+  font-size: 16px;
+  color: #666;
+  margin-bottom: 10px;
+}
+
+header .contact {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+
+  font-size: 14px;
+  color: #555;
+}
+
+header .contact li::after {
+  content: "|";
+  margin-left: 12px;
+}
+
+header .contact li:last-child::after {
+  content: "";
+}
+
+/* Profile -------------------------------------------*/
+
+/* Skill -------------------------------------------*/
+
+.skills {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px 32px;
+}
+
+.skills h2 {
+  grid-column: 1 / -1;
+}
+
+.skills h3 {
+  font-size: 14px;
+  margin-bottom: 6px;
+  color: #444;
+}
+
+.skills article {
+  margin-bottom: 12px;
+}
+
+.skills article ul {
+  list-style: none;
+  padding: 0;
+
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.skills article li {
+  background: #f3f4f6;
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-size: 13px;
+}
+
+/* Experience -------------------------------------------*/
+
+.experience article .meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.experience article .tech {
+  font-size: 14px;
+  color: #444;
+  margin-top: 4px;
+}
+
+.experience article ul {
+  margin-top: 8px;
+  padding-left: 18px;
+}
+
+.experience article ul li {
+  margin-bottom: 4px;
+}
+
+/* Projects -------------------------------------------*/
+
+.projects article .meta {
+  margin-bottom: 6px;
+}
+
+/* Education -------------------------------------------*/
+
+.education article .meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+/* Languages -------------------------------------------*/
+
+/* Print optimization -------------------------------------------*/
+
+@media print {
+
+  body {
+    margin: 0;
+    max-width: 100%;
+    font-size: 12px;
+  }
+
+  a {
+    color: black;
+    text-decoration: none;
+  }
+
+}
